@@ -1,21 +1,39 @@
-# WinEase
+<p align="center"><img src="public/brand-icon.png" width="76" alt="WinEase"></p>
 
-极简 Windows 工具箱：清理、空间管理、应用管理与常用系统设置。
+<h1 align="center">WinEase</h1>
 
-[下载 WinEase 1.0.0](https://github.com/soberbw-hash/WinEase/releases/tag/v1.0.0)
+<p align="center">电脑空间不够、开机太慢，先查明原因，再决定改哪一项。</p>
 
-未来定位与功能取舍见 [产品方向](docs/product-direction.md)。
+<p align="center"><a href="https://github.com/soberbw-hash/WinEase/releases/latest">下载 Windows x64 版</a>　·　<a href="docs/cleanup-and-storage.md">清理规则</a>　·　<a href="docs/network-workspace.md">网络诊断</a></p>
 
-品牌原图与图标生成方式见 [品牌资源](docs/branding/README.md)。
+## 第一次用，从「一键检查」开始
 
-## v1.0.0
+首页检查不会改系统。先看扫描结果，只勾选你确定要处理的项目，再确认执行。
 
-- 默认窗口 1280 × 820，根据显示器工作区与 DPI 自动缩小；组件中心三列布局。
-- 内置鸿蒙字体，字号与密度按窗口自动适配；进程、启动项和弹窗显示应用图标，Snipaste 与其他组件统一排版。
-- 整合网络急救箱：检查、按问题修复、自动备份和复检；专项操作及还原默认折叠，详见 [整合与调研](docs/network-integration.md)。
-- 首页为「一键检查 → 集中查看结果 → 确认一键优化」，汇总清理、空间、体检、网络、开机、持续资源分析、更新安装维护、功能偏好与预装应用九类结果。设备信息移至设置，赞助位于设置 → 关于。
-- 删除 AI、本地模型、Qclaw、Ollama、首页截图和最近结果。
-- Tauri 2.12.1 + Rust + WebView2 Evergreen，React 19.3 / Vite 8。
+| 想解决的问题 | 先去哪儿 |
+| --- | --- |
+| C 盘快满了 | **空间管理**：点占用图，逐层找到大文件夹，再看大文件和重复文件 |
+| 临时文件太多 | **清理**：查看扫描范围和文件列表，确认后再删 |
+| 开机慢、后台程序多 | **应用管理**：查看进程与启动项，先停用不需要的自启动 |
+| 能连 Wi-Fi 却打不开网页 | **网络**：先诊断，按问题选择修复，再看复检结果 |
+| 不确定电脑哪里不对 | **电脑体检**：查看磁盘、内存、更新和近期系统错误 |
+
+**删除前先分清两种操作。**「清理」里的缓存确认后直接删除。「空间管理」选中的个人文件先移到回收站，清空回收站才释放空间；无法回收时会报告失败。
+
+## 看看实际界面
+
+按 1280 × 820 的应用默认尺寸截取浏览器预览；没有运行 Windows 原生检查或修复。
+
+**从首页开始检查**
+
+![WinEase 一键检查页面，左侧为清理、空间管理和网络等入口](docs/readme/one-click-check.jpg)
+
+**单独检查网络**
+
+![WinEase 网络页面，分别查看连接、DNS、联网验证与代理](docs/readme/network-check.jpg)
+
+<details>
+<summary>全部页面与功能</summary>
 
 ## 功能
 
@@ -30,6 +48,11 @@
 | 网络 | 网卡、IPv4/IPv6、DNS、直连/代理、TUN/路由、Hosts、WinHTTP 诊断；按证据修复、备份还原、脱敏报告；下载/上传 Mbps 测速、延迟和抖动 |
 | 组件 | Everything、Snipaste、BCUninstaller 等组件的安装、打开、修复、更新与卸载 |
 | 设置 | 设备信息与日志、紧凑组件列表、关于中的开源声明、老板键、关于与赞助 |
+
+</details>
+
+<details>
+<summary>哪些操作会改系统，哪些能还原</summary>
 
 ## 操作边界
 
@@ -47,6 +70,27 @@
 - 文件显示设置首次修改前备份原值，修改/还原后自动重启当前会话资源管理器。统一系统修复经管理员授权运行 DISM RestoreHealth 与 SFC，不自动重启整台电脑。
 - 老板键为模拟更新界面，不执行 Windows 更新。应用内 Ctrl + Alt + B 切换、Esc 退出，设置页可直接进入。
 
+</details>
+
+<details>
+<summary>版本记录、产品方向与品牌资料</summary>
+
+## v1.0.0
+
+- 默认窗口 1280 × 820，根据显示器工作区与 DPI 自动缩小；组件中心三列布局。
+- 内置鸿蒙字体，字号与密度按窗口自动适配；进程、启动项和弹窗显示应用图标，Snipaste 与其他组件统一排版。
+- 整合网络急救箱：检查、按问题修复、自动备份和复检；专项操作及还原默认折叠，详见 [整合与调研](docs/network-integration.md)。
+- 首页为「一键检查 → 集中查看结果 → 确认一键优化」，汇总清理、空间、体检、网络、开机、持续资源分析、更新安装维护、功能偏好与预装应用九类结果。设备信息移至设置，赞助位于设置 → 关于。
+- 删除 AI、本地模型、Qclaw、Ollama、首页截图和最近结果。
+- Tauri 2.12.1 + Rust + WebView2 Evergreen，React 19.3 / Vite 8。
+
+[产品方向](docs/product-direction.md) · [品牌资源](docs/branding/README.md)
+
+</details>
+
+<details>
+<summary>开发、测试与技术说明</summary>
+
 ## 开发
 
 ```powershell
@@ -54,8 +98,8 @@ npm ci
 npm run tauri dev
 npm run build
 cargo test --manifest-path src-tauri/Cargo.toml --lib
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-network-safety.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-network-speed.ps1
+powershell -NoProfile -File scripts/test-network-safety.ps1
+powershell -NoProfile -File scripts/test-network-speed.ps1
 npm run tauri build -- --bundles nsis
 ```
 
@@ -65,8 +109,10 @@ npm run tauri build -- --bundles nsis
 
 社区调优的取舍与新增实现见 [调研记录](docs/community-optimization-research.md) 和 [实现记录](docs/community-implementation.md)。预装应用和维护操作默认保留，由用户查看证据并选择后确认执行。
 
-最新 [一键优化配置组](docs/optimization-presets.md) 将 16 组可用配置纳入默认优化建议，检查后确认执行；优化设置默认收起，开关关闭恢复优化前。预装应用与维护操作仍按各自确认规则处理。
+[一键优化配置组](docs/optimization-presets.md) 将 16 组可用配置纳入默认优化建议，检查后确认执行；优化设置默认收起，开关关闭恢复优化前。预装应用与维护操作仍按各自确认规则处理。
 
-本轮空间图、两列配置、紧凑结果与 Piik/RustDesk/LocalSend 组件的实现和调研见 [体验与组件记录](docs/experience-and-components.md)。
+空间图、两列配置、紧凑结果与 Piik/RustDesk/LocalSend 组件的实现和调研见 [体验与组件记录](docs/experience-and-components.md)。
 
 独立网络入口、网站测试和公网 IP 信息的范围与验证见 [网络页面](docs/network-workspace.md)。
+
+</details>

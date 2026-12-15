@@ -1,5 +1,11 @@
 # WinEase 品牌资源
 
+<img src="../../public/brand-icon.png" width="80" alt="WinEase 界面图标">
+
+[查看原图](icon-master.png) · [回到项目首页](../../README.md)
+
+## 先确认原图
+
 `icon-master.png` 是用户提供的原始 PNG（1254 × 1254，RGBA），按原始字节保存。它是应用品牌图标的唯一来源，不重绘、不改色、不裁切、不添加效果。
 
 SHA-256：`92979f558c078217d6bae22aa7a4ee01c73e24204109bb47b19aaa8e80724655`
