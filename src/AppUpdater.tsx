@@ -36,7 +36,7 @@ export function AppUpdater() {
       if (
         typeof url !== "string" ||
         !url.startsWith(
-          "https://github.com/soberbw-hash/WinEase/releases/download/",
+          "https://github.com/soberbw/WinEase/releases/download/",
         )
       )
         throw Error("更新下载地址不属于 WinEase 官方发布。");

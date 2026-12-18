@@ -212,7 +212,7 @@ export function SettingsPage({
             <button
               className="setting-line"
               type="button"
-              onClick={() => onOpenTarget("https://github.com/soberbw-hash")}
+              onClick={() => onOpenTarget("https://github.com/soberbw")}
             >
               <span>我的主页</span>
               <span aria-hidden="true">↗</span>
@@ -221,7 +221,7 @@ export function SettingsPage({
               className="setting-line"
               type="button"
               onClick={() =>
-                onOpenTarget("https://github.com/soberbw-hash/WinEase")
+                onOpenTarget("https://github.com/soberbw/WinEase")
               }
             >
               <span>项目仓库</span>
@@ -231,7 +231,7 @@ export function SettingsPage({
               className="setting-line"
               type="button"
               onClick={() =>
-                onOpenTarget("https://github.com/soberbw-hash/WinEase/issues")
+                onOpenTarget("https://github.com/soberbw/WinEase/issues")
               }
             >
               <span>反馈问题</span>

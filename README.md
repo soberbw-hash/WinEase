@@ -4,7 +4,7 @@
 
 **C 盘快满了，先查是哪一类文件占着空间。** WinEase 把缓存、个人大文件、开机项、系统状态和网络问题分开检查。看到建议以后，由你决定哪些执行、哪些先不动。
 
-**[下载 Windows x64 安装版](https://github.com/soberbw-hash/WinEase/releases/latest)** · [清理规则](docs/cleanup-and-storage.md) · [网络诊断](docs/network-workspace.md) · [软件许可](LICENSE)
+**[下载 Windows x64 安装版](https://github.com/soberbw/WinEase/releases/latest)** · [清理规则](docs/cleanup-and-storage.md) · [网络诊断](docs/network-workspace.md) · [软件许可](LICENSE)
 
 ## 第一次打开
 

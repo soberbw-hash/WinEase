@@ -21,7 +21,7 @@ try {
         pub_date = [DateTime]::UtcNow.ToString('o')
         platforms = @{'windows-x86_64' = @{
             signature = (Get-Content -LiteralPath $winEaseSignature -Raw -Encoding UTF8).Trim()
-            url = "https://github.com/soberbw-hash/WinEase/releases/download/v$winEaseVersion/$winEaseName"
+            url = "https://github.com/soberbw/WinEase/releases/download/v$winEaseVersion/$winEaseName"
         }}
     }
     $winEaseReleaseDir = Join-Path $winEaseRepo 'output\release'

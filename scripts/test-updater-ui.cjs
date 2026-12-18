@@ -7,7 +7,7 @@ async (page)=>{
       if(cmd==='plugin:updater|check'){
         if(window.updateMode==='error')throw 'fixture network failure';
         if(window.updateMode==='current')return null;
-        return {rid:1,version:'1.0.1',currentVersion:'1.0.0',rawJson:{platforms:{'windows-x86_64':{url:window.updateMode==='bad'?'https://example.invalid/program.exe':'https://github.com/soberbw-hash/WinEase/releases/download/v1.0.1/WinEase_1.0.1_x64-setup.exe'}}}};
+        return {rid:1,version:'1.0.1',currentVersion:'1.0.0',rawJson:{platforms:{'windows-x86_64':{url:window.updateMode==='bad'?'https://example.invalid/program.exe':'https://github.com/soberbw/WinEase/releases/download/v1.0.1/WinEase_1.0.1_x64-setup.exe'}}}};
       }
       if(cmd==='plugin:updater|download')return new Promise(resolve=>window.finishDownload=()=>resolve(2));
       return null;
